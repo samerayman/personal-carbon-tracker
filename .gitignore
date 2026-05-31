@@ -1,0 +1,16 @@
+# local env (real password)
+.env
+
+# Docker volumes (data is persisted there)
+pgdata/
+metabase-data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
